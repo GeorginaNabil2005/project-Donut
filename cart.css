@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500&display=swap');
+/* body {
+    font-family: 'Arial', sans-serif;
+    padding: 20px;
+    background-color: #fff6f6;
+  }
+  
+  header h1 {
+    text-align: center;
+    color: #d15f5f;
+  } */
+  body {
+          font-family: Arial, sans-serif;
+          padding: 20px;
+          background-color: #f4caca;
+        }
+        .cart {
+          width: 50%;
+          margin: auto;
+          background: rgb(251, 246, 246);
+          border-radius: 10px;
+          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+          padding: 20px;
+        }
+        .cart h1 {
+          text-align: center;
+        }
+        .cart-item {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 10px 0;
+          border-bottom: 1px solid #9d9595;
+        }
+        .cart-item:last-child {
+          border-bottom: none;
+        }
+        .cart-item button {
+          margin-left: 5px;
+          padding: 5px 10px;
+          background-color: #333;
+          color: white;
+          border: none;
+          border-radius: 5px;
+          cursor: pointer;
+        }
+        .cart-item button:hover {
+          background-color: #0056b3;
+        }
+        .total {
+          margin-top: 20px;
+          font-size: 18px;
+          font-weight: bold;
+          text-align: right;
+        }

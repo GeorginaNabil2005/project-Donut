@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500&display=swap');
+:root{
+  --pink:#e85393;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+div h1  ,p{
+  font-family: "Pacifico", cursive;
+          font-weight: 400;
+          font-style: normal;
+}
+div input , button{
+  font-family: "Cinzel", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+body {
+  background-image: url(../images/reg.jpg);
+    background-repeat: no-repeat;  
+    background-position: top;   
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form {
+    width: 100%;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin: 10px 0;
+    box-shadow: none;                 
+    font-size: 16px;
+    background: none;
+    border: none;
+
+
+}
+
+h1 {
+    text-align: center;
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    color:#666;
+    text-transform: capitalize;
+    font-weight: bolder;
+    font-family:'Comic Sans MS';
+  font-style:italic;
+}
+
+div{
+    margin-bottom: 5px;
+    
+
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+ width: 100%;
+  padding: 16px ;
+  margin: 10px 0;
+  border:  2px solid palevioletred; 
+  border-radius: 60px;
+  background-color: white;
+  box-shadow: 0px 5px 10px 1px rgba(0, 0, 0, 0.1);
+  font-size: 20px;
+  Outline: none;
+  Transition: .5s;
+}
+button {
+    width: 100%;
+    Height: 60px;
+    padding: 10px 20px;
+    background-color: #0f1011;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background:hotpink;
+   
+}
+
+p {
+  color: #666;
+    text-align: center;
+    margin-top: 15px;
+}
+
+a {
+    color: #666;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+.input-box .input-field{
+  Width: 100%;
+  Height: 60px;
+  Font-size: 17px;
+  Padding: 0 25px;
+  Margin-bottom: 15px;
+  Border-radius: 30px;
+  border:  2px solid palevioletred;
+  Box-shadow: 0px 5px 10px 1px rgba(0,0,0, 0.05);
+  Outline: none;
+  Transition: .3s;
+}
+::placeholder{
+  Font-weight: 500;
+  Color: #222;
+}
+.input-field:focus{
+  Width: 105%;
+}
+ 

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donuts store</title>
+    <link rel="stylesheet" href="css/Home.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+   <nav> <!--  مبدأيا كدة بسم الله دا اسمه ناف مش هيدر  -->
+    
+           <div class="loge">
+            <a href="#">Pookie's Donuts <span>. . </span></a>
+           </div>
+
+       <div class ="items"> 
+          <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="product4 .html">Products</a></li>
+            <li><a href="#contact">Contact</a></li>  <!-- Connect by id -->  
+             <li><a href="Register Hera.html">Register</a></li> 
+            
+          </ul>
+        </div>
+        <div class="nav-btn">
+         
+            <a href="#" class="fa-solid fa-heart"></a>
+            <a href="cart.html" class="cart-icon">🛒</a>
+
+            <a class="ri-notification-3-line"></a>
+        </div>
+  
+</nav>
+<section class="home "> <!-- This is must be header -->
+
+    <div class="content">
+    
+    <h3> welcome to Pookie's Donuts</h3>
+    
+    <span> Made with love, topped with sweetness </span>
+    
+    <p>At Pookie, we craft soft and delicate donuts in both classic and creative flavors.
+       We offer custom options for gifts and special occasions, with a smooth delivery service —
+       because we believe that sweetness starts with the very first impression.
+    </p>
+    <a href="#" class="btn">shop now</a>
+    </div>
+     </section>
+
+
+   <section class="popular-donuts">
+        <h2>The Best Seller </h2>
+        <div class="donut-list">
+          <div class="donut-item">
+            <img src="./images/chocolate.jpg" alt="Chocolate Glazed">
+            <h3>Choco Caramel Dream </h3>
+            <p>170 EPG </p>
+            <a href="cart.html" class="btn"> Add to Cart</a>
+          </div>
+          <div class="donut-item">
+            <img src="./images/pistachio.jpg" alt="Sprinkle">
+            <h3> Matcha Almond Bliss </h3>
+            <p> 190 EPG  </p>
+            <a href="cart.html" class="btn">Add to Cart</a>
+          </div>
+          <div class="donut-item">
+            <img src="./images/strub.jpeg.jpg" alt="Strawberry">
+            <h3>Strawberry</h3>
+            <p> 200 EPG </p>
+            <a href="cart.html" class="btn">Add to Cart</a>
+          </div>
+          <div class="donut-item">
+            <img src="./images/cinn.jpeg.jpg" alt="Cinnamon Sugar">
+            <h3>Cinnamon Sugar</h3>
+            <p> 250 EPG </p>
+            <a href="cart.html" class="btn">Add to Cart</a>
+          </div>
+        </div>
+      </section>
+
+      
+      <section id="contact" class="reviews-section"> <!-- here connected the id  -->
+        <div class="review-box">
+          <div class="review-text">
+            <h2>Customer Reviews</h2>
+            <div class="stars">★★★★★</div>
+            <p>Thanks for your review! At Pookies Donuts, we value your feedback and appreciate your support!</p>
+            <span class="author">pookie's Family</span>
+          </div>
+          <div class="review-map">
+            <img src="./images/map.jpg" alt="map"/>
+          </div>
+        </div>
+      </section>
+ 
+
+      <footer class="footer">
+        <div class="footer-container">
+          <ul class="social-links">
+            <li><a href=" https://facebook.com"target= "_top"><i class="ri-facebook-fill"></i></a></li>
+            <li><a href="https://instagram.com " target= "_top"><i class="ri-instagram-fill"></i></a></li>
+            <li><a href="https://twitter.com" target= "_top"   ><i class="ri-twitter-fill"></i></a></li>
+            <li><a href="#"><i class="ri-phone-fill"></i></a></li>
+          </ul>
+          <p>&copy; 2025 Donut Shop. All rights reserved.</p>
+        </div>
+      </footer>
+       <script>
+        // Welcome message on page load
+        window.onload = function() {
+          alert("Welcome to Pookie's Donuts Store! 🍩");
+        };
+      
+        // Interaction with the 'Shop Now' button
+        document.addEventListener("DOMContentLoaded", function() {
+          const shopBtn = document.querySelector(".btn");
+      
+          if (shopBtn) {
+            shopBtn.addEventListener("click", function(event) {
+              event.preventDefault(); // Prevents jumping to #
+              alert("🎉 Redirecting you to the order section! Enjoy the sweetest donuts 🍩");
+            });
+          }
+        });
+        document.addEventListener("DOMContentLoaded", function () {
+    const heartIcon = document.querySelector(".fa-heart");
+    const cartIcon = document.querySelector(".ri-shopping-cart-2-line");
+    const notificationIcon = document.querySelector(".ri-notification-3-line");
+
+    if (heartIcon) {
+      heartIcon.addEventListener("click", function (event) {
+        event.preventDefault();
+        alert("❤️ You liked this!");
+      });
+    }
+
+    if (cartIcon) {
+      cartIcon.addEventListener("click", function () {
+        alert("🛒 Your cart is currently empty.");
+      });
+    }
+
+    if (notificationIcon) {
+      notificationIcon.addEventListener("click", function () {
+        alert("🔔 You have no new notifications.");
+      });
+    }
+  });
+      </script> 
+      
+
+
+
+
+
+
+
+</body>
+</html>

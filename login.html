@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login </title>
+    <link rel="stylesheet" href="css/login.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  
+</head>
+<body>
+
+   <form class="test1">  <!-- دي لازم تكون فورم مش ديف -->
+    <div class="login-header">
+        <header>Login</header>
+    </div>
+
+
+    <div class="input-box">
+        <input type="email"  class="input-field"     id="email" name="email" placeholder="Email"  required>
+    </div>
+    <div class="input-box">
+        <input type="password" class="input-field" placeholder="Password" autocomplete="off" required  minlength="8">
+    </div>
+    <div class="forgot">
+        <section>
+            <input type="checkbox" id="check">
+            <label for="check">Remember me</label>
+        </section>
+        <section>
+            <a href="#">Forgot password</a>
+        </section>
+    </div>
+    <div class="input-submit">
+        <button class="submit-btn" id="submit"></button>
+        <label for="submit">Sign In</label>
+    </div>
+    <div class="sign-up-link">
+        <p>Don't have account? <a href="Register Hera.html">Sign Up</a></p>
+    </div>
+      
+     
+     
+    </form> 
+
+
+
+    <script>
+        
+        document.addEventListener("DOMContentLoaded", function () {
+          const form = document.querySelector("form");
+      
+          form.addEventListener("submit", function (e) {
+            e.preventDefault(); 
+      
+
+            // هنا بيطلع رسالة ان اليوزر سجل والدنيا تمام
+            alert("You login successfully!");
+            // وهنا هينقلو ع الصفحة التانية
+            window.location.href = "Home.html";
+          });
+        });
+      </script>
+
+
+</body>
+</html>

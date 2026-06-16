@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500&display=swap');
+:root{
+          --pink:#e85393;
+
+}
+*{ 
+          margin: 0; border: 0;
+          box-sizing: border-box;
+          text-transform:capitalize;
+          outline: none; border:"none";
+         text-decoration: none;
+         transition: .2s linear;
+}
+.loge , .items,.main-title ,h3,h2{
+          font-family: "Pacifico", cursive;
+          font-weight: 400;
+          font-style: normal;
+
+}
+P{
+          font-family: "Cinzel", serif;
+          font-optical-sizing: auto;
+          font-weight: 500;
+          font-style: normal;
+         
+}
+
+html{
+          font-size: 62.5%;
+          scroll-behavior: smooth;
+          scroll-padding-top: 6rem;
+          overflow-x: hidden;
+}
+section{
+  padding: 2rem 9%;
+}
+.btn{
+  display: inline;
+  margin-top: 1rem ;
+  border-radius: 5rem;
+  background: #333;
+  color: #fff;
+  padding: .9rem 3.5rem;
+  cursor: pointer;
+  font-size: 1.5rem ;
+  margin-left: 20px
+}
+.btn:hover{
+  background: var(--pink);
+}
+nav{
+  position: fixed;
+  top: 0;left: 0;right: 0;
+  background-color :#fff ;
+  padding: 2rem 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000;
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+}
+
+nav .loge a {
+  font-size: 3rem;
+  color:#333;
+  font-weight:bolder;
+}
+nav .loge a span {
+color:  #e8c1ab;
+}
+nav .items ul li {
+        
+  font-size:2rem ;
+  padding: 0 1.5rem;
+  display: inline;
+}
+
+.items ul li a {
+color:#666;
+}
+.items ul li a:hover{
+color:var(--pink);
+}
+nav .nav-btn a{
+font-size: 2.5rem;
+color: #666;
+margin-left: 1b.5rem;
+}
+nav .nav-btn a:hover{
+color: var(--pink);
+}
+
+ 
+
+
+.home{
+  display: flex;
+  align-items: center; 
+  min-height: 100vh;
+background:url(../images/amona.jpg)no-repeat ;
+background-size: cover  ;
+background-position: center;
+}
+.home .content{
+  max-width: 70rem;
+  
+}
+.home .content h3{
+  font-size: 5rem; 
+  color:#333 ;
+}
+
+.home .content span{
+  font-size: 2rem; 
+  color:#b47474  ;
+  padding-left:30px;
+  line-height: 1.5;
+}
+
+.home .content p{
+  font-size: 1.5rem; 
+  color:#999  ;
+  padding-left:30px;
+  line-height: 1.8; 
+  max-width: 600px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+/* استرها يارب  */
+.popular-donuts {
+  text-align: center;
+  background-color: #fff4f4;
+  padding: 40px 20px;
+}
+
+.popular-donuts h2 {
+  font-size: 30px;
+  color: #5a2c1c;
+  margin-bottom: 30px;
+}
+
+.donut-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.donut-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 400px; 
+  padding: 20px;
+  text-align: center;
+}
+.donut-item .btn{
+  margin-top: auto;
+}
+.donut-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.donut-item h3 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+}
+
+.donut-item p {
+  font-size: 16px;
+  color: #555;
+  
+}
+
+.donut-item .btn a{
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+
+}
+
+.donut-item .btn a:hover {
+  background-color:#ff6d8a;
+}
+/* امونه حلوه واموره */
+
+.reviews-section {
+  background-color: #fef1ea;
+  padding: 30px;
+  border-radius: 15px;
+  margin: 0px auto;
+  max-width: 100%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  width:100%;
+  
+}
+
+.review-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.review-text {
+  flex: 1;
+  min-width: 400px;
+}
+
+.review-text h2 {
+  font-size: 33px;
+  color: #5a2d0c;
+  margin-bottom: 10px;
+}
+
+.stars {
+  color: #f2b01e;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.review-text p {
+  font-size: 15px;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.author {
+  font-size: 15px;
+  font-weight: bold;
+  color: #666;
+}
+
+.review-map img {
+  width: 300px;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+/* يارب يا ستار  */
+
+.footer {
+  background-color: #fff4f4;
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 0px;
+}
+
+.footer-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.social-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  margin-bottom: 15px;
+}
+
+.social-links li a {
+  font-size: 24px;
+  color: #5a2c1c;
+  transition: color 0.3s;
+}
+
+.social-links li a:hover {
+  color: #ff6d8a;
+}
+
+.footer p {
+  color: #555;
+  font-size: 14px;
+}

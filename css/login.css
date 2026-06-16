@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  .login-header , p{
+    font-family: "Pacifico", cursive;
+          font-weight: 400;
+          font-style: normal;
+  }
+  .input-box input , label ,section a{
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+  }
+  
+.input-box .input-field{
+    Width: 100%;
+    Height: 60px;
+    Font-size: 17px;
+    Padding: 0 25px;
+    Margin-bottom: 15px;
+    Border-radius: 30px;
+    border:  2px solid palevioletred;
+    Box-shadow: 0px 5px 10px 1px rgba(0,0,0, 0.05);
+    Outline: none;
+    Transition: .3s;
+}
+Body{
+    Display: flex;
+    Justify-content: center;
+    Align-items: center;
+    Min-height: 100vh;
+   background-image: url(../images/inputt.jpg);
+}
+.test1{
+
+    Display: flex;
+    Justify-content: center;
+    Flex-direction: column;
+    Width: 440px;
+    Height: 480px;
+    Padding: 30px;
+
+}
+.login-header{
+    
+    Text-align: center;
+    Margin: 20px 0 40px 0;
+}
+.login-header header{
+    Color: #666;
+    font-size: 4rem;
+    Font-weight: 90;
+}
+
+::placeholder{
+    Font-weight: 500;
+    Color: #222;
+}
+.input-field:focus{
+    Width: 105%;
+}
+.forgot{
+    Display: flex;
+    Justify-content: space-between;
+    Margin-bottom: 40px;
+}
+Section{
+    Display: flex;
+    Align-items: center;
+    Font-size: 14px;
+    Color: #555;
+}
+
+#check{
+    Margin-right: 10px;
+}
+A{
+    Text-decoration: none;
+}
+A:hover{
+    Text-decoration: underline;
+}
+Section a{
+    Color: #555;
+}
+.input-submit{
+    Position: relative;
+}
+.submit-btn{
+    Width: 100%;
+    Height: 60px;
+    Background: #222;
+    Border: none;
+    Border-radius: 30px;
+    Cursor: pointer;
+    Transition: .3s;
+}
+.input-submit label{
+    Position: absolute;
+    Top: 45%;
+    Left: 50%;
+    Color: #fff;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    Transform: translate(-50%, -50%);
+    Cursor: pointer;
+}
+.submit-btn:hover{
+    Background:#333;
+    Transform: scale(1.05,1);
+    background:hotpink;
+}
+.sign-up-link{
+    Text-align: center;
+    Font-size: 15px;
+    Margin-top: 20px;
+}
+.sign-up-link a{
+    Color:#333;
+    Font-weight: 600;
+}
+
+
+
+
+
+
+
+
+  
+
+  
+  
+  
+  
+  

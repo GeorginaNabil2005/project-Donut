@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="cart.css">
+  
+</head>
+<body>
+  <div class="cart">
+    <h1>Shopping Cart</h1>
+    <div id="cart-items"></div>
+    <div class="total">Total: $<span id="total">0</span></div>
+  </div>
+
+  <script>
+    // بيانات السلة
+    let cart = [
+      { id: 1, name: "Product 1", quantity: 1, price: 50 },
+      { id: 2, name: "Product 2", quantity: 1, price: 30 },
+    ];
+
+    // عرض العناصر في السلة
+    function renderCart() {
+      const cartItemsContainer = document.getElementById("cart-items");
+      cartItemsContainer.innerHTML = ""; // تنظيف السلة قبل التحديث
+
+      cart.forEach((item) => {
+        const cartItem = document.createElement("div");
+        cartItem.classList.add("cart-item");
+        cartItem.innerHTML = `
+          <span>${item.name} - $${item.price} x ${item.quantity}</span>
+          <div>
+            <button onclick="addProductQuantity(${item.id})">+</button>
+            <button onclick="removeProductQuantity(${item.id})">-</button>
+            <button onclick="deleteProduct(${item.id})">Delete</button>
+          </div>
+        `;
+        cartItemsContainer.appendChild(cartItem);
+      });
+
+      updateTotal();
+    }
+
+    // إضافة كمية لمنتج
+    function addProductQuantity(productId) {
+      const product = cart.find((item) => item.id === productId);
+      if (product) {
+        product.quantity++;
+        renderCart();
+      }
+    }
+
+    // تقليل كمية منتج
+    function removeProductQuantity(productId) {
+      const product = cart.find((item) => item.id === productId);
+      if (product) {
+        if (product.quantity > 1) {
+          product.quantity--;
+        } else {
+          deleteProduct(productId);
+        }
+        renderCart();
+      }
+    }
+
+    // حذف منتج من السلة
+    function deleteProduct(productId) {
+      cart = cart.filter((item) => item.id !== productId);
+      renderCart();
+    }
+
+    // تحديث الإجمالي
+    function updateTotal() {
+      const total = cart.reduce((sum, item) => sum + item.quantity * item.price, 0);
+      document.getElementById("total").textContent = total.toFixed(2);
+    }
+
+    // بدء العرض
+    renderCart();
+  </script>
+</body>
+</html>
